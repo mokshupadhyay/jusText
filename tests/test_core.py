@@ -56,6 +56,7 @@ def test_nav_is_removed():
     "<canvas>fallback</canvas>",
     "<audio>fallback</audio>",
     "<video>fallback</video>",
+    "<template>text</template>",
 ])
 def test_non_content_element_is_removed(element):
     html = "<div>Actual article text.</div>" + element
